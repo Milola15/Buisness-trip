@@ -1,4 +1,4 @@
-import NavBar from "./NavBar.jsx";
+import NavBar from "./NavBar";
 
 export const navItems = [
   { href: "/business-trips", label: "Business Trips" },
