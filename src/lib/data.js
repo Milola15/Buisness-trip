@@ -2,7 +2,7 @@ export const destinations = [
   {
     slug: "chine",
     nom: "Chine",
-    resume: "Usines, marchés de gros et fournisseurs",
+    resume: "Usines, marchés de gros etc",
     titre: "La Chine, au cœur des opportunités commerciales.",
     description:
       "Business Trips en Chine : visites d’usines, marchés de gros et rencontres avec des fournisseurs, en format multisectoriel ou spécialisé.",
@@ -10,7 +10,7 @@ export const destinations = [
     commerceTitre: "Au plus près des usines et des marchés de gros.",
     commerce: [
       { titre: "Visiter les usines", texte: "Rencontrer les fabricants sur leur site permet de vérifier les capacités de production, la qualité, les délais et les quantités minimales de commande. Selon le programme confirmé, des visites d’usines et d’ateliers peuvent être organisées dans vos secteurs d’intérêt." },
-      { titre: "Explorer les marchés de gros", texte: "Dans les villes spécialisées, des marchés et des centres commerciaux réunissent des milliers de fournisseurs au même endroit : mode, accessoires, beauté, décoration, articles de maison, électronique. Vous comparez produits, prix et conditions en quelques jours. Selon les dates, des salons professionnels peuvent compléter le programme." },
+      { titre: "Explorer les marchés de gros", texte: "Dans les villes spécialisées, des marchés et des centres commerciaux réunissent des milliers de fournisseurs au même endroit : mode, accessoires, etc. Vous comparez produits, prix et conditions en quelques jours. Selon les dates, des salons professionnels peuvent compléter le programme." },
       { titre: "Négocier et sécuriser vos achats", texte: "Prix, quantités minimales, échantillons, délais de fabrication, modes de paiement et d’expédition : nous vous aidons à préparer vos questions et à comprendre les étapes d’un achat en Chine, jusqu’au transport vers votre pays." },
     ],
     photos: [
@@ -23,17 +23,17 @@ export const destinations = [
     ],
     tags: [],
     definitions: {},
-    secteurs: "Mode, beauté, accessoires, décoration, équipements et machines.",
+    secteurs: "Mode, beauté, accessoires etc",
   },
   {
     slug: "turquie",
     nom: "Turquie",
-    resume: "Matériaux de construction, confection, construction et intérieur",
+    resume: "Matériaux de construction, confection etc",
     titre: "Un carrefour d’opportunités pour vos ambitions.",
     description:
-     "Business Trips en Turquie : matériaux de construction, BTP et aménagement intérieur (avec option textile et confection), selon un programme ciblé ou multisectoriel.",
+     "Business Trips en Turquie : matériaux de construction, BTP et aménagement intérieur etc, selon un programme ciblé ou multisectoriel.",
 texte :
-"Matériaux de construction, second œuvre, aménagement intérieur et savoir-faire textile : la Turquie s'impose comme un hub industriel et de production majeur, idéalement situé entre l’Europe, l’Afrique et le Moyen-Orient. Nos voyages d'affaires s'adaptent à vos besoins : un programme 100 % dédié au BTP et à l'habitat, ou un parcours multisectoriel combinant plusieurs filières selon les préinscriptions et la cohérence des visites.",
+"Matériaux de construction, aménagement intérieur etc: la Turquie s'impose comme un hub industriel et de production majeur, idéalement situé entre l’Europe, l’Afrique et le Moyen-Orient. Nos voyages d'affaires s'adaptent à vos besoins : un programme 100 % dédié au BTP et à l'habitat, ou un parcours multisectoriel combinant plusieurs filières selon les préinscriptions et la cohérence des visites.",
 commerceTitre :
 "Un hub industriel de référence pour le BTP et le textile aux portes de l’Europe.",
     commerce: [
@@ -52,12 +52,12 @@ commerceTitre :
       "Mode et textile": "Tout l’univers de l’habillement : tissus, confection, prêt-à-porter, tenues de cérémonie et accessoires. Des visites d’ateliers et de grossistes permettent de comparer les collections, les finitions et les conditions de commande.",
       "Construction et aménagement": "Les matériaux et équipements pour bâtir et décorer : carrelage, marbre et pierre naturelle, mobilier, luminaires, quincaillerie, sanitaire. Des visites de fabricants et de showrooms permettent d’évaluer la qualité avant de commander.",
     },
-    secteurs: "Matériaux, construction et aménagement intérieur, textile, prêt-à-porter.",
+    secteurs: "Matériaux, textile, prêt-à-porter etc",
   },
   {
     slug: "dubai",
     nom: "Dubaï",
-    resume: "Réseautage, création d’entreprise et investissement",
+    resume: "Réseautage, création d’entreprise etc",
     titre: "Là où les idées rencontrent les opportunités.",
     description:
       "Business Trip à Dubaï : réseautage professionnel, création d’entreprise, implantation et investissement, puis découverte des souks et des marchés. Démarches de visa prises en charge par notre équipe.",
@@ -82,7 +82,7 @@ commerceTitre :
       "Implantation": "Installer votre activité dans le pays : choix d’une zone et d’une forme de société, licences, bureaux et démarches à prévoir. Les interventions spécialisées sont soumises à confirmation.",
       "Investissement": "Explorer des pistes pour placer votre capital dans des projets locaux et rencontrer des professionnels du terrain. Il s’agit de découvrir et de comprendre les opportunités, pas de recevoir un conseil financier personnalisé.",
     },
-    secteurs: "Réseautage, création d’entreprise, investissement et négoce, selon votre projet.",
+    secteurs: "Réseautage, création d’entreprise etc",
   },
 ];
 

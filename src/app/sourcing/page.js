@@ -36,7 +36,7 @@ const details = {
 const faits = [
   { valeur: "48 à 72 h", texte: "pour une première réponse, en heures ouvrées" },
   { valeur: "10 à 20 jours", texte: "ouvrés pour la recherche standard de fournisseurs" },
-  { valeur: "Dès 1 000 €", texte: "de budget marchandises, avec le Sourcing Essentiel" },
+  { valeur: "Minimum 1 000 €", texte: "de budget marchandises, pour le Sourcing Essentiel" },
   { valeur: "Gratuite", texte: "la demande de devis, sans engagement" },
 ];
 
@@ -46,7 +46,7 @@ const questions = [
   { q: "Combien de temps faut-il pour obtenir une réponse ?", r: "Notre équipe vous répond dans un délai indicatif de 48 à 72 heures ouvrées après l’envoi de votre demande." },
   { q: "Quand les recherches commencent-elles ?", r: "Les recherches approfondies débutent après validation du devis et paiement des honoraires fixes convenus. La demande de devis, elle, est gratuite et sans engagement." },
   { q: "Combien de temps dure la recherche de fournisseurs ?", r: "Comptez 10 à 20 jours ouvrés pour la recherche et la présentation des fournisseurs. Ce délai ne comprend ni la fabrication ni la livraison." },
-  { q: "Quel budget faut-il prévoir ?", r: "Le budget de marchandises commence à 1 000 € pour le Sourcing Essentiel et à 1 500 € pour le Sourcing Intégral. Les honoraires, et la commission pour la formule Intégral, sont communiqués sur devis." },
+  { q: "Quel budget faut-il prévoir ?", r: "Le budget de marchandises minimum est de 1 000 € pour le Sourcing Essentiel et de 1 500 € pour le Sourcing Intégral. Les honoraires, et la commission pour la formule Intégral, sont communiqués sur devis." },
   { q: "Que se passe-t-il si je ne passe pas commande ?", r: "Les honoraires de recherche rémunèrent le travail réalisé, même sans commande ultérieure, dans le respect des droits légaux applicables. Aucune commission sur achat n’est due en l’absence de commande." },
   { q: "Puis-je utiliser mon propre transitaire ?", r: "Oui. Vous pouvez faire appel à votre propre transitaire ou demander une mise en relation avec un partenaire logistique." },
   { q: "Cherchez-vous aussi dans d’autres pays ?", r: "Nos marchés prioritaires sont la Chine, la Turquie et Dubaï. Nous étudions aussi les demandes hors de ces marchés, sous réserve de faisabilité et de conformité réglementaire." },
@@ -64,7 +64,6 @@ const Coche = () => (
 
 export default function Sourcing() {
   const marches = destinations.map((d) => ({ ...d, photo: d.photos[1] || d.photos[0] }));
-  const credits = [...new Set(marches.map((m) => m.photo.credit).filter(Boolean))].join(", ");
   return (
     <>
       <PageHero titre="Vous avez un besoin ? Nous recherchons les solutions." intro="Marchandises destinées à la revente, équipements professionnels, machines, matériaux ou produits spécifiques : nous étudions votre projet et recherchons des solutions d’approvisionnement adaptées. Basée en Côte d’Ivoire, N&K Global Business accompagne les clients où qu’ils se trouvent.">
@@ -116,7 +115,6 @@ export default function Sourcing() {
             ))}
           </ul>
           <p className="mt-6 max-w-3xl text-brume">Vous recherchez des produits dans un autre pays ou un autre secteur ? Présentez-nous votre besoin : nous étudions aussi les demandes hors de nos marchés prioritaires, sous réserve de faisabilité et de conformité réglementaire.</p>
-          {credits && <p className="mt-3 text-xs text-brume">Photos : {credits}, via Unsplash.</p>}
         </div>
       </section>
 

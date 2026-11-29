@@ -46,20 +46,22 @@ export default function APropos() {
 
       <section className="sombre bg-marine py-20 text-white">
         <div className="wrap grid items-center gap-14 md:grid-cols-[.8fr_1fr]">
-          <div className="relative mx-auto w-full max-w-sm before:absolute before:inset-0 before:translate-x-4 before:translate-y-4 before:border before:border-or md:max-w-none">
-            <Image
-              src="/eve-konan.jpg"
-              width={1024}
-              height={1536}
-              sizes="(min-width: 768px) 40vw, 90vw"
-              alt="Portrait d’Eve Konan, fondatrice de N&K Global Business, bras croisés, en tenue bordeaux sur fond bleu-vert"
-              className="relative h-auto w-full"
-            />
+          <div className="mx-auto w-full max-w-sm border border-or/70 p-3 md:max-w-none">
+            <div className="relative aspect-[4/5] overflow-hidden">
+              <Image
+                src="/eve-konan.jpg"
+                fill
+                sizes="(min-width: 768px) 40vw, 90vw"
+                alt="Portrait d’Eve Konan, fondatrice de N&K Global Business, bras croisés, en tenue bordeaux sur fond bleu-vert"
+                className="object-cover object-[center_20%]"
+              />
+            </div>
           </div>
           <div className="max-w-xl">
             <h2 className="font-display text-4xl font-semibold">Eve Konan</h2>
             <p className="mt-1 font-semibold text-or">Fondatrice de N&amp;K Global Business</p>
-            <p className="mt-6 text-lg text-white/80">Une démarche nourrie par l’expérience entrepreneuriale, les échanges internationaux et la compréhension des besoins des porteurs de projets. Notre approche privilégie l’écoute, la préparation et un accompagnement humain adapté à chaque ambition.</p>
+            <p className="mt-6 text-lg text-white/80">Franco-ivoirienne, Eve Konan puise dans ses deux cultures et son expérience entrepreneuriale pour créer des passerelles entre les ambitions et les opportunités internationales.</p>
+            <p className="mt-4 text-lg text-white/80">À travers N&amp;K Global Business, elle accompagne les porteurs de projets avec écoute, préparation et engagement. Chaque accompagnement est pensé pour répondre aux besoins et aux objectifs de chacun.</p>
             <blockquote className="mt-8 border-l-4 border-or pl-5 font-display text-2xl leading-snug">Connecter les ambitions aux opportunités internationales.</blockquote>
           </div>
         </div>

@@ -28,7 +28,6 @@ export default async function Destination({ params }) {
   if (!d) notFound();
   const autres = destinations.filter((x) => x.slug !== d.slug);
   const [vedette, ...extras] = d.photos;
-  const credits = [...new Set(d.photos.map((p) => p.credit).filter(Boolean))].join(", ");
   const ratio = (p) => (p.w > p.h ? (extras.length === 1 ? "aspect-[16/9]" : "aspect-[3/2]") : "aspect-[4/5]");
   return (
     <>
@@ -69,7 +68,6 @@ export default async function Destination({ params }) {
                 </figure>
               ))}
             </div>
-            {credits && <p className="mt-3 text-xs text-brume">Photos : {credits}, via Unsplash.</p>}
           </div>
         </section>
       )}
@@ -103,7 +101,7 @@ export default async function Destination({ params }) {
           {d.tags.length > 0 && <TagsDefinitions tags={d.tags} definitions={d.definitions} />}
           <h2 className="mt-12 font-display text-2xl font-semibold text-marine">Secteurs et marchés visés</h2>
           <p className="mt-2 max-w-2xl text-brume">{d.secteurs}</p>
-          <p className="mt-6 max-w-3xl text-sm text-brume">Séjours jusqu’à 8 jours, trajets compris. Dates, activités, inclusions et exclusions sont confirmées avant toute réservation définitive. La préinscription est gratuite et sans engagement.</p>
+          <p className="mt-6 max-w-3xl text-sm text-brume">Jusqu’à 8 jours, trajets compris. Dates, activités, inclusions et exclusions confirmées avant réservation. Préinscription gratuite, sans engagement.</p>
           <Link href="/contact" className={`${btnDark} mt-8`}>Demander des informations</Link>
         </div>
       </section>

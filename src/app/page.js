@@ -48,7 +48,7 @@ export default function Accueil() {
       <section className="bg-ivoire py-20">
         <div className="wrap">
           <h2 className="font-display text-3xl font-semibold text-marine sm:text-4xl">Trois destinations, un même objectif.</h2>
-          <p className="mt-4 max-w-2xl text-brume">Vous n’avez pas encore d’entreprise ou de projet précis ? Vous avez aussi votre place : nos groupes accueillent les professionnels expérimentés comme ceux qui veulent découvrir et s’inspirer.</p>
+          <p className="mt-4 max-w-2xl text-brume">Vous n’avez pas encore d’entreprise ou de projet précis ? Vous avez aussi votre place : N&K Global business accueil les professionnels expérimentés mais également  ceux qui souhaitent découvrir et s’inspirer.</p>
           <ul className="mt-10 divide-y divide-marine/15 border-y border-marine/15">
             {destinations.map((d) => (
               <li key={d.slug}>
@@ -86,8 +86,9 @@ export default function Accueil() {
           <h2 className="font-display text-3xl font-semibold sm:text-4xl">Votre prochaine opportunité commence ici.</h2>
           <p className="mx-auto mt-4 max-w-xl text-white/80">Un Business Trip, une préinscription gratuite ou un besoin de sourcing : présentez-nous votre projet.</p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
+           < Link href="/contact" className={btnLine}>Me préinscrire à un voyage</Link>
             <Link href="/sourcing/devis" className={btnGold}>Demander un devis de sourcing</Link>
-            <Link href="/contact" className={btnLine}>Me préinscrire à un voyage</Link>
+            
           </div>
         </div>
       </section>
